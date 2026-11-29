@@ -1,0 +1,3 @@
+# local builds
+/*/pvvc-*
+!/*/pvvc-extension.json

@@ -1,0 +1,8 @@
+{
+  "protocol": 1,
+  "name": "echo",
+  "kind": "notify",
+  "version": "0.1.0",
+  "description": "print a summary of the received data (example extension)",
+  "required_fields": ["date", "pv", "cost_usd"]
+}
