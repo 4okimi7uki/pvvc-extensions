@@ -15,12 +15,14 @@ pvvc extension upgrade <name>                                            # 最�
 | 名前 | 種類 | 内容 |
 | --- | --- | --- |
 | [echo](echo) | notify | 受け取ったデータの概要を表示する（サンプル）。`pvvc report --notify=echo` |
+| [donut](donut) | command（隠し） | ピンクのアイシングとスプレーがのったドーナツが回る。`pvvc donut` |
 
 ## 拡張機能を追加する
 
 1. `<name>/` に `main.go` と `pvvc-extension.json` を置く（[echo](echo) を参照）
    - SDK: [`github.com/4okimi7uki/pvvc/pkg/pvvcsdk`](https://github.com/4okimi7uki/pvvc/tree/main/pkg/pvvcsdk)
    - `pvvc-extension.json` の `name` はディレクトリ名と同じにする
+   - `"hidden": true` にした command は、help や補完に出ない隠しコマンドになる
 2. 手元で試す
 
    ```bash

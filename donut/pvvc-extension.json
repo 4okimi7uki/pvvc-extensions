@@ -1,0 +1,8 @@
+{
+  "protocol": 1,
+  "name": "donut",
+  "kind": "command",
+  "version": "0.1.0",
+  "description": "spin a frosted donut",
+  "hidden": true
+}
