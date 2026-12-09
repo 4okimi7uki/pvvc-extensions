@@ -43,11 +43,25 @@ Usage:
   pvvc post slack [--text <message>]
 
 The message is read from stdin when --text is omitted.
-Slack mrkdwn (*bold*, <https://example.com|link>) is rendered.
 To post the report itself, use pvvc report --notify instead.
+
+Write the message in Slack mrkdwn, not Markdown:
+  bold           *text*                  (not **text**)
+  italic         _text_
+  strikethrough  ~text~                  (not ~~text~~)
+  link           <https://example.com|text>  (not [text](url))
+  code           ` + "`code`" + `, or a block in triple backticks
+  quote          > text
+  list           - item  (plain text; there is no list syntax)
+  heading        none; use a *bold* line
+  table          none; align columns in a code block
+  escape         & < > as &amp; &lt; &gt; (except in links)
 
 Examples:
   pvvc post slack --text "Released v2.0.0"
+  pvvc post slack --text "*Weekly summary*
+- PV: 1,234,567 (+3.2%)
+- Cost/PV: ¥0.0123"
   pvvc get --fields date,pv --format csv | pvvc post slack
 `
 

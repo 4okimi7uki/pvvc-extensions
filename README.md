@@ -16,7 +16,7 @@ pvvc extension upgrade <name>                                            # 最�
 | --- | --- | --- |
 | [echo](echo) | notify | 受け取ったデータの概要を表示する（サンプル）。`pvvc report --notify=echo` |
 | [donut](donut) | command（隠し） | ピンクのアイシングとスプレーがのったドーナツが回る。`pvvc donut` |
-| [post](post) | command | 自分で書いた文面を Slack に投稿する。`pvvc post slack --text "..."`（標準入力からも可） |
+| [post](post) | command | 自分で書いた文面を Slack に投稿する（書き方は [mrkdwn](post/README.md#書き方mrkdwn)）。`pvvc post slack --text "..."`（標準入力からも可） |
 
 ## 拡張機能を追加する
 
