@@ -16,6 +16,7 @@ pvvc extension upgrade <name>                                            # 最�
 | --- | --- | --- |
 | [echo](echo) | notify | 受け取ったデータの概要を表示する（サンプル）。`pvvc report --notify=echo` |
 | [donut](donut) | command（隠し） | ピンクのアイシングとスプレーがのったドーナツが回る。`pvvc donut` |
+| [post](post) | command | 自分で書いた文面を Slack に投稿する。`pvvc post slack --text "..."`（標準入力からも可） |
 
 ## 拡張機能を追加する
 
@@ -23,6 +24,8 @@ pvvc extension upgrade <name>                                            # 最�
    - SDK: [`github.com/4okimi7uki/pvvc/pkg/pvvcsdk`](https://github.com/4okimi7uki/pvvc/tree/main/pkg/pvvcsdk)
    - `pvvc-extension.json` の `name` はディレクトリ名と同じにする
    - `"hidden": true` にした command は、help や補完に出ない隠しコマンドになる
+   - pvvc のシークレットが要るときは `"secrets": ["slack.webhook_url"]` のように書く。
+     インストール時に利用者が許可すると、`SLACK_WEBHOOK_URL` などの環境変数で渡される（pvvc v2 以降）
 2. 手元で試す
 
    ```bash
